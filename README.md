@@ -66,5 +66,4 @@ Open the URL printed by Vite (default `http://localhost:5173`).
 
 ---
 
-## Built While Preparing for Summer of Bitcoin 2027
 Contributions, feedback, and technical reviews welcome.
