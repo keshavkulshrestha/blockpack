@@ -1,0 +1,6 @@
+[
+  { "txid": "A", "fee": 100,  "weight": 400, "parents": [] },
+  { "txid": "B", "fee": 1000, "weight": 400, "parents": ["A"] },
+  { "txid": "C", "fee": 2000, "weight": 400, "parents": ["A"] },
+  { "txid": "D", "fee": 4000, "weight": 400, "parents": ["B", "C"] }
+]

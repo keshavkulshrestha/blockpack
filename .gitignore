@@ -1,0 +1,11 @@
+# Rust
+engine/target/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

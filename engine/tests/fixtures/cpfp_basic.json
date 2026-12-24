@@ -1,0 +1,5 @@
+[
+  { "txid": "parent_low",  "fee": 100,   "weight": 800, "parents": [] },
+  { "txid": "child_high",  "fee": 50000, "weight": 600, "parents": ["parent_low"] },
+  { "txid": "normal_mid",  "fee": 8000,  "weight": 800, "parents": [] }
+]
